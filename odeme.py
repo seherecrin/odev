@@ -1,3 +1,5 @@
+from sepet import sepet, fiyatlar
+
 print("\n--- ALIŞVERİŞ FİŞİ ---")
 
 toplam = 0
